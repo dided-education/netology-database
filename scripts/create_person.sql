@@ -1,4 +1,6 @@
-CREATE SCHEMA netology;
+CREATE SCHEMA IF NOT EXISTS netology;
+
+DROP TABLE IF EXISTS persons;
 
 CREATE TABLE persons (
     name VARCHAR(30) NOT NULL,

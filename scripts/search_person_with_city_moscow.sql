@@ -1,7 +1,5 @@
-USE netology;
-
 SELECT
     name,
     surname
-FROM persons
-WHERE city_of_living is "MOSCOW";
+FROM netology.persons
+WHERE city_of_living LIKE 'MOSCOW';
